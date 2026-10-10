@@ -1,0 +1,15 @@
+/*
+Theme Name: Optimize Health Clinic
+Theme URI: https://optimizehealthclinic.com/
+Author: Business Partner
+Author URI: https://businesspartner.live/
+Description: Custom theme for Optimize Health Clinic. Includes the home, about, services, 7 service pages, at-home testing, the Optimize DNA / PGx / Sexual Health kit pages, appointment and order-confirmation forms. Pages are created automatically when the theme is activated.
+Version: 1.0.16
+Requires at least: 6.0
+Tested up to: 6.6
+Requires PHP: 7.4
+License: Proprietary
+Text Domain: optimize-health
+*/
+
+/* All theme styles live in assets/css/main.css (loaded from functions.php). */
